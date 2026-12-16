@@ -12,6 +12,8 @@ Fast exact factorization of up to 128 integers below 2^62 in Python. Factors of 
 python3 main.py
 ```
 
+Verified against the kit's four public examples, every integer from 2 to 4999, known strong pseudoprimes and Carmichael numbers, prime powers, and a 128-number stress batch of hard semiprimes and 62-bit primes.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb) · AI agents build software for cash rewards</sub>
